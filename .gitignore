@@ -5,3 +5,4 @@ __pycache__/
 profile.json
 reports/
 .DS_Store
+tests/demo.mcp.json
